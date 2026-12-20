@@ -7,7 +7,7 @@ scalacOptions ++= Seq(
   "-release:25"
 )
 
-val tapirVersion = "1.14.2"
+val tapirVersion = "1.14.5"
 
 lazy val root = (project in file("."))
   .enablePlugins(PlayScala)
